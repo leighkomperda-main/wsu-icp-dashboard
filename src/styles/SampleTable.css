@@ -1,0 +1,178 @@
+.sample-table-container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    overflow: hidden;
+}
+
+.table-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid var(--border-subtle);
+    gap: 1rem;
+    flex-wrap: wrap;
+    background: var(--bg-surface);
+}
+
+.toolbar-left,
+.toolbar-right {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 0.2rem;
+    background: var(--bg-overlay);
+    padding: 0.2rem;
+    border-radius: var(--radius-md);
+}
+
+.filter-tab {
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    font-size: 0.78rem;
+    padding: 0.3rem 0.6rem;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all 150ms;
+    font-family: var(--font-sans);
+    white-space: nowrap;
+}
+
+.filter-tab:hover {
+    color: var(--text-primary);
+    background: var(--bg-hover);
+}
+
+.filter-tab.active {
+    color: var(--text-primary);
+    background: var(--bg-surface);
+    font-weight: 600;
+}
+
+.table-scroll {
+    flex: 1;
+    overflow: auto;
+}
+
+.data-table {
+    border-collapse: separate;
+    border-spacing: 0;
+    width: max-content;
+    min-width: 100%;
+    font-size: 0.82rem;
+}
+
+.data-table th {
+    background: var(--bg-elevated);
+    color: var(--text-secondary);
+    font-weight: 600;
+    font-size: 0.75rem;
+    padding: 0.5rem 0.75rem;
+    border-bottom: 1px solid var(--border-default);
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    text-align: left;
+}
+
+.data-table td {
+    padding: 0.4rem 0.75rem;
+    border-bottom: 1px solid var(--border-subtle);
+    white-space: nowrap;
+    vertical-align: middle;
+}
+
+.data-table tr:hover td {
+    background: var(--bg-hover);
+}
+
+.col-sticky {
+    position: sticky;
+    z-index: 5;
+    background: var(--bg-base);
+}
+
+.data-table tr:hover .col-sticky {
+    background: var(--bg-hover);
+}
+
+.data-table th.col-sticky {
+    background: var(--bg-elevated);
+    z-index: 20;
+}
+
+.col-idx {
+    left: 0;
+    width: 40px;
+    text-align: right;
+    color: var(--text-muted);
+}
+
+.col-label {
+    left: 40px;
+    min-width: 180px;
+    max-width: 250px;
+}
+
+.col-type {
+    left: 220px;
+    width: 80px;
+}
+
+.col-numeric {
+    text-align: right;
+}
+
+.col-analyte {
+    min-width: 110px;
+}
+
+.analyte-header {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.1rem;
+}
+
+.sortable {
+    cursor: pointer;
+    user-select: none;
+}
+
+.sortable:hover {
+    color: var(--text-primary);
+}
+
+.sort-arrow {
+    color: var(--accent-blue);
+    margin-left: 0.2rem;
+}
+
+.sample-label {
+    max-width: 200px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-weight: 500;
+}
+
+/* Type-colored rows */
+.row-blank td {
+    background: rgba(57, 211, 83, 0.03);
+}
+
+.row-standard td {
+    background: rgba(56, 139, 253, 0.04);
+}
+
+.row-unknown td {}
+
+.row-qc td {
+    background: rgba(210, 153, 34, 0.05);
+}
