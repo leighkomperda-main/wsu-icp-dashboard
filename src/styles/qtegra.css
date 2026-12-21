@@ -1042,7 +1042,10 @@
 /* ─── Modal Dialog (Custom Formula Columns fx) ────────────────────────────── */
 .q-modal-backdrop {
   position: fixed;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   z-index: 9500;
   background: rgba(15, 23, 42, 0.55);
   display: flex;
@@ -1477,7 +1480,10 @@
 
 .q-modal-backdrop {
   position: fixed;
-  inset: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
   z-index: 500;
   background: rgba(15, 23, 42, 0.55);
   backdrop-filter: blur(2px);
