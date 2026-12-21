@@ -1,4 +1,4 @@
-const CACHE_NAME = 'qtegra-studio-v1';
+const CACHE_NAME = 'qtegra-studio-v2';
 const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {

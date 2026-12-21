@@ -8,6 +8,8 @@ export default defineConfig({
   base: './',
   plugins: [react(), viteSingleFile()],
   build: {
+    target: ['es2018', 'chrome70'],
+    cssTarget: 'chrome70',
     outDir: 'dist-singlefile',
     emptyOutDir: true,
     assetsInlineLimit: 100000000,
